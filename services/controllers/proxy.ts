@@ -1,0 +1,2 @@
+function proxy(vpn = "CyberGhost"){
+}
